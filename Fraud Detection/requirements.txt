@@ -1,0 +1,5 @@
+streamlit>=1.49
+pandas>=2.0
+plotly>=5.18
+Babel>=2.15
+requests>=2.31
